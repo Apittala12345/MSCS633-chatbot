@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Django DB
+db.sqlite3
+chatbot.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
